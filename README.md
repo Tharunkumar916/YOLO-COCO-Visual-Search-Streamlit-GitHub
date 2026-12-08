@@ -6,12 +6,19 @@ To design and implement an intelligent image recognition system using PyTorch an
 
 # 2. OBJECTIVES
 1.To obtain and arrange image datasets containing cats, dogs, and pandas.
+
 2.To prepare images by resizing, converting, and normalizing them into a suitable format.
+
 3.To implement image augmentation techniques to increase dataset diversity and reduce overfitting.
+
 4.To utilize the pre-trained ResNet18 architecture for feature extraction and classification.
+
 5.To train the neural network using training images and monitor its performance through validation.
+
 6.To measure classification performance using test accuracy, a confusion matrix, and a classification report.
+
 7.To identify animal categories from newly uploaded images.
+
 8.To create a user-friendly web interface using Streamlit for real-time image classification.
 
 # 3. INTRODUCTION
