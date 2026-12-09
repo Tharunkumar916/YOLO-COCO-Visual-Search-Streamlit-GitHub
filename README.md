@@ -330,3 +330,12 @@ if uploaded_file is not None:
 
 
 ```
+# OUTPUT
+<img width="697" height="495" alt="image" src="https://github.com/user-attachments/assets/8df22bba-8086-47c9-84cd-d335a6f71be6" />
+<img width="692" height="537" alt="image" src="https://github.com/user-attachments/assets/8d88e007-5922-44a7-a3f2-afdcffe2cfc1" />
+<img width="577" height="640" alt="image" src="https://github.com/user-attachments/assets/84bfed84-dcfe-46bf-a1fc-367f012af4e4" />
+
+# RESULT
+The AI-based animal image classification system was successfully developed using PyTorch and the ResNet18 Transfer Learning architecture. The model was trained and evaluated using images belonging to three categories: Cats, Dogs, and Pandas. Image preprocessing and data augmentation techniques were applied to improve the model's learning capability. The trained model was integrated into a Streamlit web application, allowing users to upload images and obtain the predicted animal category along with its confidence score. The classification performance was analyzed using test accuracy, a confusion matrix, and a classification report.
+
+Thus, the project successfully demonstrates the implementation of an AI-based image classification system capable of recognizing and distinguishing cats, dogs, and pandas from uploaded images.
